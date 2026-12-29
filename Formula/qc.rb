@@ -5,27 +5,27 @@
 class Qc < Formula
   desc "QCode developer CLI: sign in, claim a key, set up AI coding tools"
   homepage "https://qcode.qinity.my"
-  version "0.5.1"
+  version "0.6.1"
   # qc is closed-source; there is no SPDX identifier to record.
   license :cannot_represent
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/getfde-admin/qc-releases/releases/download/cli/v0.5.1/qc_0.5.1_darwin_arm64.tar.gz"
-      sha256 "6c7282f913abf699f1a1b72c3685b4800c1dc8c294bc2694837fe2c328e55d72"
+      url "https://github.com/getfde-admin/qc-releases/releases/download/cli/v0.6.1/qc_0.6.1_darwin_arm64.tar.gz"
+      sha256 "9f91f25941797aa28e8880ba9d8141dbcbf84913a9ec3c3a6e91436ab023d2c7"
     else
-      url "https://github.com/getfde-admin/qc-releases/releases/download/cli/v0.5.1/qc_0.5.1_darwin_amd64.tar.gz"
-      sha256 "84b4f9ecf8ea5575f0b3d43a73350b97fb17f3728f333534476e3061da0451d8"
+      url "https://github.com/getfde-admin/qc-releases/releases/download/cli/v0.6.1/qc_0.6.1_darwin_amd64.tar.gz"
+      sha256 "6298dde20b1c36dd613430e1ea7fd3574b760429ec5bb3e5b59e5c65cbe7ad06"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/getfde-admin/qc-releases/releases/download/cli/v0.5.1/qc_0.5.1_linux_arm64.tar.gz"
-      sha256 "98fe9851a536fdb5eb403e05d3aa0ffd7ffe6d2dacf20e897f0b2a626fe61937"
+      url "https://github.com/getfde-admin/qc-releases/releases/download/cli/v0.6.1/qc_0.6.1_linux_arm64.tar.gz"
+      sha256 "36a78881c7061ce93b27f6bc357dd6e5096ba80ff2cdc8d05e635a4cfb07853a"
     else
-      url "https://github.com/getfde-admin/qc-releases/releases/download/cli/v0.5.1/qc_0.5.1_linux_amd64.tar.gz"
-      sha256 "48c87f183a69ffbe655fea2c6df73a31d1e7004a9eaec6c56948a61ee6332d73"
+      url "https://github.com/getfde-admin/qc-releases/releases/download/cli/v0.6.1/qc_0.6.1_linux_amd64.tar.gz"
+      sha256 "df008052b6e93e26d3342e6ebcd47ebb5e7eed47a59096d04ae061edcc2a73d5"
     end
   end
 
